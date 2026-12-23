@@ -9,5 +9,5 @@ Controls: Left-click to place food
 <img width="941" height="473" alt="image" src="https://github.com/user-attachments/assets/17a22e3e-b323-4252-bce6-ff1455d012eb" />
 
 # AI use
-AI was used to help me make my project but mainly it wasn't used for code. It was used instead to ask questions about how to implement different ideas in JavaScript and to improve the game quality like decreasing the number of needed game calculations by using a spatial grid
+AI was used to help me make my project but mainly it wasn't used for code. It was used instead to ask questions about how to implement different ideas in JavaScript and to improve the game quality like decreasing the number of needed game calculations by using a spatial grid.
 
