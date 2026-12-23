@@ -3,7 +3,9 @@ This is a game where you place down food for the ants to collect and use. There 
 
 # Playing the game
 Playing the game is very simple: just press the link below!
+
 Controls: Left-click to place food
+
 [Play demo here](https://peaceful-gelato-c794b4.netlify.app)
 
 <img width="941" height="473" alt="image" src="https://github.com/user-attachments/assets/17a22e3e-b323-4252-bce6-ff1455d012eb" />
